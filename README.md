@@ -91,8 +91,8 @@ This is a learning project, not production software. Known gaps include no role-
 
 ## Authors
 
-- Muhammad Rizqi Ramadhani
-- _teammate name_
+- Muhammad Rizqi Ramadhani 
+- Ailsha Azka
 
 ## License
 
