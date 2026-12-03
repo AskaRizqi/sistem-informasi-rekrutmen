@@ -16,10 +16,6 @@ Catatan:
 - Kalau MySQL memakai password, ubah di `config/koneksi.php`.
 - Perlu internet saat menjalankan karena Bootstrap dimuat dari CDN.
 
-## Yang perlu diisi kelompok
-
-- `config/anggota.php`: nama, NIM, dan peran anggota (tampil di footer).
-- `config/app.php`: `NAMA_KELOMPOK`.
 
 ## Struktur database (db_rekrutmen)
 
